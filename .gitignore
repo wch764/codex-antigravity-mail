@@ -1,0 +1,5 @@
+/.local/
+/.codex/hooks.json
+/.codex/config.toml
+.DS_Store
+Thumbs.db

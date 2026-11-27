@@ -1,0 +1,12 @@
+[features]
+hooks = true
+
+[sandbox_workspace_write]
+network_access = true
+writable_roots = [__HUB__]
+
+[mcp_servers.mcp_agent_mail]
+url = "__MCP_URL__"
+enabled = true
+startup_timeout_sec = 20
+tool_timeout_sec = 60

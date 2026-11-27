@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Mail Collab (/mail)"
+  short_description: "Start, join, or finish a session-preserving Gemini x Codex research subproject via MCP Agent Mail."
+  default_prompt: "Use the mail skill to join or manage an active research subproject space."
